@@ -6,6 +6,7 @@ Welcome to the LiveBroadcast wiki! Click one of the links below to get the help 
 
 ***
 
+* Home
 * [Commands](https://github.com/jwolff52/LiveBroadcast/wiki/Commands)
 * [Permissions](https://github.com/jwolff52/LiveBroadcast/wiki/Permssions)
 * [Downloads](https://github.com/jwolff52/LiveBroadcast/wiki/Downloads)
