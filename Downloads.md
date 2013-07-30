@@ -12,9 +12,9 @@
 ## Source
 There are two different ways that you can download and play with the LiveBroadcast source code.
 ### Zip file/Tarball !!!THIS WILL ONLY GIVE YOU A COPY OF THE MASTER BRANCH, IT WILL NOT SETUP THE REPOSITORY!!!
-[Click here](https://github.com/jwolff52/LiveBroadcast/ZIPBALL/master) to download the master branch as a .zip file.
+[Click here](https://github.com/jwolff52/LiveBroadcast/zipball/master) to download the master branch as a .zip file.
 
-[Click here](https://github.com/jwolff52/LiveBroadcast/TARBALL/master) to download the master branch as a tarball.
+[Click here](https://github.com/jwolff52/LiveBroadcast/tarball/master) to download the master branch as a tarball.
 ### Fork and clone
 1. First fork the repo
 2. Next in your git bash, navigate to your base directory for example "C:/Programming/Repos" and type the following.
