@@ -16,7 +16,7 @@ There are two different ways that you can download and play with the LiveBroadca
 
 [Click here](https://github.com/jwolff52/LiveBroadcast/TARBALL/master) to download the master branch as a tarball.
 ### Fork and clone
-1. First fork the repo![Fork the repo](http://freetutsunlimited.x10.mx/jwolff52/programming/LiveBroadcast/fork.png)
+1. First fork the repo
 2. Next in your git bash, navigate to your base directory for example "C:/Programming/Repos" and type the following.
 ```
 $ git clone git@github.com:YOUR_USERNAME/LiveBroadcast.git
