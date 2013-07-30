@@ -4,7 +4,7 @@
 
 * [Home](https://github.com/jwolff52/LiveBroadcast/wiki/Home)
 * [Commands](https://github.com/jwolff52/LiveBroadcast/wiki/Commands)
-* [Permissions](https://github.com/jwolff52/LiveBroadcast/wiki/Permssions)
+* [Permissions](https://github.com/jwolff52/LiveBroadcast/wiki/Permissions)
 * Downloads
 
 ***
