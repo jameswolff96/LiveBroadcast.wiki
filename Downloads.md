@@ -10,11 +10,14 @@
 ***
 
 ## Source
-There are two different ways that you can download and play with the LiveBroadcast source code.
-### Zip file/Tarball !!!THIS WILL ONLY GIVE YOU A COPY OF THE MASTER BRANCH, IT WILL NOT SETUP THE REPOSITORY!!!
+There are two ways that you can download and play with the LiveBroadcast source code.
+
+### Zip file/Tarball NOTE: This will only give you a copy of the master branch, not the .jar for CraftBukkit.
+
 [Click here](https://github.com/jwolff52/LiveBroadcast/zipball/master) to download the master branch as a .zip file.
 
 [Click here](https://github.com/jwolff52/LiveBroadcast/tarball/master) to download the master branch as a tarball.
+
 ### Fork and clone
 1. First fork the repo
 2. Next in your git bash, navigate to your base directory for example "C:/Programming/Repos" and type the following.
@@ -27,7 +30,9 @@ $ git clone git@github.com:YOUR_USERNAME/LiveBroadcast.git
 ## Compiled .jar
 
 ###STABLE Release
-Click one of the download links above, in the dist/ directory will be a copy of the most recent STABLE build.
+
+The most recent stable release can be found on [BukkitDev](http://dev.bukkit.org/bukkit-plugins/livebroadcast/) or right here on [GitHub](http://github.com/jwolff52/LiveBroadcast/releases)!
 
 ###BETA Builds
-Go to jwolff52.zapto.org:8080/jenkins for the most recent builds.
+
+Click [here](http://jwolff52.noip.me) for the most recent builds.
