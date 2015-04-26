@@ -35,4 +35,4 @@ The most recent stable release can be found on [BukkitDev](http://dev.bukkit.org
 
 ###BETA Builds
 
-Click [here](http://jwolff52.noip.me/job/LiveBroadcast/lastSuccessfulBuild) for the most recent builds.
+Click [here](http://jwolff52.noip.me/jenkins/job/LiveBroadcast/lastSuccessfulBuild) for the most recent builds.
