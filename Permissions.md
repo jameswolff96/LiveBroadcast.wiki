@@ -9,4 +9,4 @@
 
 ***
 
-A full, in-depth listing of LiveBroadcast's permission node can be found [here](http://jwolff52.github.io/LiveBroadcast/#permissions)!
+A full, in-depth listing of LiveBroadcast's permission nodes can be found [here](http://jwolff52.github.io/LiveBroadcast/#permissions)!
